@@ -19,13 +19,13 @@
 ## 최신 블로그 글 (자동 업데이트)
 
 <!-- BLOG-POST-LIST:START -->
+- [취준생이 직접 만든 자소서 작성·교차검수 AI 자동화 파이프라인](https://m.blog.naver.com/xoosl0331/224517136084) (2026-12-15)
 - [매일 아침 6시 20분 미국 주식 대시보드 갱신하고 8시에 AI 뉴스레터까지 받아보는 자동화](https://m.blog.naver.com/xoosl0331/224512437471) (2026-12-11)
 - [1년 전 만든 시흥 아파트 R Shiny 앱, AI 에이전트랑 다시 뜯어고친 기록](https://m.blog.naver.com/xoosl0331/224499990699) (2026-12-01)
 - [[ADP실기]시계열 기초](https://m.blog.naver.com/xoosl0331/224247131048) (2026-04-09)
 - [[ADP통계] 상관분석 정리](https://m.blog.naver.com/xoosl0331/224244059467) (2026-04-07)
 - [[ADP통계] 카이제곱(Chi-square test) 검정 정리](https://m.blog.naver.com/xoosl0331/224243066577) (2026-04-06)
 - [[ADP통계] 분산분석(ANOVA) 심화편: 비모수, 반복측정, 교호작용 시각화](https://m.blog.naver.com/xoosl0331/224242870118) (2026-04-06)
-- [[ADP통계] 3개 이상의 집단 차이 비교: 분산분석(ANOVA) 및 사후검정](https://m.blog.naver.com/xoosl0331/224242771003) (2026-04-06)
 <!-- BLOG-POST-LIST:END -->
 
 ---
