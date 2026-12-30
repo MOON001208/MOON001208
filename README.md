@@ -19,7 +19,7 @@
 ## 최신 블로그 글 (자동 업데이트)
 
 <!-- BLOG-POST-LIST:START -->
-- [Selenium을 버리고 Crawl4AI + 동적 JSON API 수집으로 갈아탄 이유 (커서 페이지네이션 & 중복 제거)](https://m.blog.naver.com/xoosl0331/224533898920) (2026-12-28)
+- [Selenium을 버리고 Crawl4AI + 동적 JSON API 수집으로 갈아탄 이유 (올리브영 크롤링)](https://m.blog.naver.com/xoosl0331/224533898920) (2026-12-28)
 - [취준생이 직접 만든 자소서 작성·교차검수 AI 자동화 파이프라인](https://m.blog.naver.com/xoosl0331/224517136084) (2026-12-15)
 - [매일 아침 6시 20분 미국 주식 대시보드 갱신하고 8시에 AI 뉴스레터까지 받아보는 자동화](https://m.blog.naver.com/xoosl0331/224512437471) (2026-12-11)
 - [1년 전 만든 시흥 아파트 R Shiny 앱, AI 에이전트랑 다시 뜯어고친 기록](https://m.blog.naver.com/xoosl0331/224499990699) (2026-12-01)
